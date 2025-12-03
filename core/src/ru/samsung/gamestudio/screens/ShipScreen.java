@@ -13,9 +13,6 @@ import ru.samsung.gamestudio.components.ButtonView;
 import ru.samsung.gamestudio.components.ImageView;
 import ru.samsung.gamestudio.components.MovingBackgroundView;
 import ru.samsung.gamestudio.components.TextView;
-
-import java.util.ArrayList;
-
 public class ShipScreen extends ScreenAdapter {
 
     MyGdxGame myGdxGame;
